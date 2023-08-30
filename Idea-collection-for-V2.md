@@ -3,6 +3,7 @@
     * PoE (Maybe based on https://wesp32.com/fulldocs/)
     * Solar/Battery
     * USB
+  * SD Card support for local data logging
 
 @silvio@cyb3r.social
   - @Romses @foosel what about a backpack with a rain gauge the temperature problem on the uv sensor could be solved by putting the uv sensor in a parasol #datenzwergAddOn
