@@ -1,6 +1,6 @@
 @romses@chaos.social
   * Modular power design
-    * PoE
+    * PoE (Maybe based on https://wesp32.com/fulldocs/)
     * Solar/Battery
     * USB
 
