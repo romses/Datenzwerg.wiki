@@ -15,7 +15,7 @@
 
 Total: 14
   
-### Power consumption:
+### Power consumption
 
   - Bashful: 3 Ah
   - Doc: 3Ah
