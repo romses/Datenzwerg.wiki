@@ -11,6 +11,7 @@
 - current sensor that measures the power consumption of the Zwerg
 - MOSFET to switch off all sensors during deep sleep
 - move to ESP32
+- maybe: use BME680 instead of BME280 & SGP30 combo?
 
 ## Wishlist of the community
 
